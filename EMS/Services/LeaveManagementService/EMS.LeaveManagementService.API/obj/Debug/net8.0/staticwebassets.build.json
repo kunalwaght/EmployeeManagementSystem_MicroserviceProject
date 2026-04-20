@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "DB8uA63N44Q9ZzR5ew7pPOgJxm7l62tZ5aodUMdPC/c=",
+  "Source": "EMS.LeaveManagementService.API",
+  "BasePath": "_content/EMS.LeaveManagementService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

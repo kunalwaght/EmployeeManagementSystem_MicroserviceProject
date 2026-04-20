@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\EMS.PayrollService.API.props" />
+</Project>

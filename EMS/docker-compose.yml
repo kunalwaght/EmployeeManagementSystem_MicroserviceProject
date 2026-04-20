@@ -1,0 +1,114 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: ems-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Your_password123
+    ports:
+      - "1433:1433"
+    volumes:
+      - ems-sqldata:/var/opt/mssql
+    healthcheck:
+      test: [ "CMD", "/opt/mssql-tools18/bin/sqlcmd", "-U", "sa", "-P", "Your_password123", "-C", "-Q", "SELECT 1" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    container_name: ems-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest
+
+  employee-service:
+    build:
+      context: .
+      dockerfile: Services/EmployeeService/EMS.EmployeeService.API/Dockerfile
+    container_name: ems-employee-service
+    ports:
+      - "5001:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_EmployeeDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+
+  department-service:
+    build:
+      context: .
+      dockerfile: Services/DepartmentService/EMS.DepartmentService.API/Dockerfile
+    container_name: ems-department-service
+    ports:
+      - "5002:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_DepartmentDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+
+  attendance-service:
+    build:
+      context: .
+      dockerfile: Services/AttendanceService/EMS.AttendanceService.API/Dockerfile
+    container_name: ems-attendance-service
+    ports:
+      - "5003:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_AttendanceDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+
+  leave-management-service:
+    build:
+      context: .
+      dockerfile: Services/LeaveManagementService/EMS.LeaveManagementService.API/Dockerfile
+    container_name: ems-leave-management-service
+    ports:
+      - "5004:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_LeaveManagementDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+
+  payroll-service:
+    build:
+      context: .
+      dockerfile: Services/PayrollService/EMS.PayrollService.API/Dockerfile
+    container_name: ems-payroll-service
+    ports:
+      - "5005:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_PayrollDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+
+volumes:
+  ems-sqldata:

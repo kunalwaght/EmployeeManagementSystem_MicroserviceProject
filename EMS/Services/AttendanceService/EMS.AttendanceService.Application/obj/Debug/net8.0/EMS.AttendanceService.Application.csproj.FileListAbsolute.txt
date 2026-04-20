@@ -1,0 +1,17 @@
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.AttendanceService.Application.deps.json
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.AttendanceService.Application.dll
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.AttendanceService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.AttendanceService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.AttendanceService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\bin\Debug\net8.0\EMS.EventBus.pdb
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.csproj.AssemblyReference.cache
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.Atte.3FF54A18.Up2Date
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.dll
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\refint\EMS.AttendanceService.Application.dll
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\EMS.AttendanceService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\AttendanceService\EMS.AttendanceService.Application\obj\Debug\net8.0\ref\EMS.AttendanceService.Application.dll

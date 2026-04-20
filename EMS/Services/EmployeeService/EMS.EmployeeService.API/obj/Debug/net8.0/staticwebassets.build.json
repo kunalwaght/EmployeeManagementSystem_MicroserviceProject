@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "JTYChwuzGfUNPogOGNO8HlGWqAraaLXmBi7XUKri4J8=",
+  "Source": "EMS.EmployeeService.API",
+  "BasePath": "_content/EMS.EmployeeService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

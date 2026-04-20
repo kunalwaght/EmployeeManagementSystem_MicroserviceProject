@@ -1,0 +1,11 @@
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\bin\Debug\net8.0\EMS.PayrollService.Domain.deps.json
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\bin\Debug\net8.0\EMS.PayrollService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\bin\Debug\net8.0\EMS.PayrollService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\refint\EMS.PayrollService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\EMS.PayrollService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Domain\obj\Debug\net8.0\ref\EMS.PayrollService.Domain.dll

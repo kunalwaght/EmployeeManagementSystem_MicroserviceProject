@@ -1,0 +1,11 @@
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\bin\Debug\net8.0\EMS.LeaveManagementService.Domain.deps.json
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\bin\Debug\net8.0\EMS.LeaveManagementService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\bin\Debug\net8.0\EMS.LeaveManagementService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\refint\EMS.LeaveManagementService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\EMS.LeaveManagementService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\LeaveManagementService\EMS.LeaveManagementService.Domain\obj\Debug\net8.0\ref\EMS.LeaveManagementService.Domain.dll

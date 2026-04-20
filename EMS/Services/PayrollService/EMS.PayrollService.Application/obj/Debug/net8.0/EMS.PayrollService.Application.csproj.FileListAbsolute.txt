@@ -1,0 +1,17 @@
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.PayrollService.Application.deps.json
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.PayrollService.Application.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.PayrollService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.PayrollService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.PayrollService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\bin\Debug\net8.0\EMS.EventBus.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.csproj.AssemblyReference.cache
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.Payr.154B7D4D.Up2Date
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\refint\EMS.PayrollService.Application.dll
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\EMS.PayrollService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\PayrollService\EMS.PayrollService.Application\obj\Debug\net8.0\ref\EMS.PayrollService.Application.dll

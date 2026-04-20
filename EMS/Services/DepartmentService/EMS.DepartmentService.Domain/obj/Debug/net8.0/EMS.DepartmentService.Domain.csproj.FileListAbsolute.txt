@@ -1,0 +1,11 @@
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\bin\Debug\net8.0\EMS.DepartmentService.Domain.deps.json
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\bin\Debug\net8.0\EMS.DepartmentService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\bin\Debug\net8.0\EMS.DepartmentService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\refint\EMS.DepartmentService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\EMS.DepartmentService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\DepartmentService\EMS.DepartmentService.Domain\obj\Debug\net8.0\ref\EMS.DepartmentService.Domain.dll

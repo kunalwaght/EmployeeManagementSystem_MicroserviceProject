@@ -1,0 +1,3 @@
+MSBUILD : error MSB1003: Specify a project or solution file. The current working directory does not contain a project or solution file.
+
+Workload updates are available. Run `dotnet workload list` for more information.

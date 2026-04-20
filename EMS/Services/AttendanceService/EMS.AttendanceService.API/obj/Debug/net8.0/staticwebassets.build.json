@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "DtKEmzaCC24PjBXnGISJCGaBZBY0M9/FEpArssWzIHQ=",
+  "Source": "EMS.AttendanceService.API",
+  "BasePath": "_content/EMS.AttendanceService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,11 @@
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\bin\Debug\net8.0\EMS.Shared.deps.json
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\bin\Debug\net8.0\EMS.Shared.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\bin\Debug\net8.0\EMS.Shared.pdb
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\refint\EMS.Shared.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\EMS.Shared.pdb
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.Shared\obj\Debug\net8.0\ref\EMS.Shared.dll

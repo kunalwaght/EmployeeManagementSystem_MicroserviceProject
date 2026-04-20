@@ -1,0 +1,12 @@
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\bin\Debug\net8.0\EMS.EventBus.deps.json
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\bin\Debug\net8.0\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\bin\Debug\net8.0\EMS.EventBus.pdb
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.csproj.AssemblyReference.cache
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\refint\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\EMS.EventBus.pdb
+C:\Users\kunal\Music\EMS\BuildingBlocks\EMS.EventBus\obj\Debug\net8.0\ref\EMS.EventBus.dll

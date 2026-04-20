@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "X+ADDIF8Uhs9Ekddre0jvPVe/xj3z9LPo0OVqNx8m4M=",
+  "Source": "EMS.DepartmentService.API",
+  "BasePath": "_content/EMS.DepartmentService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

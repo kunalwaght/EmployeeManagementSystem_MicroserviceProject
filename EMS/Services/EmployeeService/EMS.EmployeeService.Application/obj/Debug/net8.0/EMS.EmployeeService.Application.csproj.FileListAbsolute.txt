@@ -1,0 +1,17 @@
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.csproj.AssemblyReference.cache
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.AssemblyInfoInputs.cache
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.AssemblyInfo.cs
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.csproj.CoreCompileInputs.cache
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EmployeeService.Application.deps.json
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EmployeeService.Application.dll
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EmployeeService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EmployeeService.Domain.dll
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EventBus.dll
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EmployeeService.Domain.pdb
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\bin\Debug\net8.0\EMS.EventBus.pdb
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.Empl.E9647ADF.Up2Date
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.dll
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\refint\EMS.EmployeeService.Application.dll
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\EMS.EmployeeService.Application.pdb
+C:\Users\kunal\Music\EMS\Services\EmployeeService\EMS.EmployeeService.Application\obj\Debug\net8.0\ref\EMS.EmployeeService.Application.dll

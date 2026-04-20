@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Bo2I7I42wDGTkdL4qxd2pF+jSReTMSVz56xz2RYyO9w=",
+  "Source": "EMS.PayrollService.API",
+  "BasePath": "_content/EMS.PayrollService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,148 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: ems-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Your_password123
+    ports:
+      - "1433:1433"
+    volumes:
+      - ems-sqldata:/var/opt/mssql
+    healthcheck:
+      test: [ "CMD", "/opt/mssql-tools18/bin/sqlcmd", "-U", "sa", "-P", "Your_password123", "-C", "-Q", "SELECT 1" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ems-network
+
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    container_name: ems-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest
+    networks:
+      - ems-network
+
+  # Employee Service (Scalable - no fixed container name or ports)
+  employee-service:
+    build:
+      context: .
+      dockerfile: Services/EmployeeService/EMS.EmployeeService.API/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_EmployeeDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    networks:
+      - ems-network
+    # No ports exposed - accessed through load balancer only
+
+  # Department Service (Scalable)
+  department-service:
+    build:
+      context: .
+      dockerfile: Services/DepartmentService/EMS.DepartmentService.API/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_DepartmentDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    networks:
+      - ems-network
+
+  # Attendance Service (Scalable)
+  attendance-service:
+    build:
+      context: .
+      dockerfile: Services/AttendanceService/EMS.AttendanceService.API/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_AttendanceDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    networks:
+      - ems-network
+
+  # Leave Management Service (Scalable)
+  leave-management-service:
+    build:
+      context: .
+      dockerfile: Services/LeaveManagementService/EMS.LeaveManagementService.API/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_LeaveManagementDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    networks:
+      - ems-network
+
+  # Payroll Service (Scalable)
+  payroll-service:
+    build:
+      context: .
+      dockerfile: Services/PayrollService/EMS.PayrollService.API/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=EMS_PayrollDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True
+      - RabbitMQ__Host=rabbitmq
+      - MT_LICENSE=suppress
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    networks:
+      - ems-network
+
+  # Nginx Load Balancer
+  nginx:
+    image: nginx:alpine
+    container_name: ems-loadbalancer
+    ports:
+      - "80:80"       # API Gateway (all services through one port)
+      - "5001:5001"   # Employee Service
+      - "5002:5002"   # Department Service
+      - "5003:5003"   # Attendance Service
+      - "5004:5004"   # Leave Management Service
+      - "5005:5005"   # Payroll Service
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - nginx-logs:/var/log/nginx
+    depends_on:
+      - employee-service
+      - department-service
+      - attendance-service
+      - leave-management-service
+      - payroll-service
+    networks:
+      - ems-network
+    restart: unless-stopped
+
+volumes:
+  ems-sqldata:
+  nginx-logs:
+
+networks:
+  ems-network:
+    driver: bridge
